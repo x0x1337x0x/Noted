@@ -681,17 +681,6 @@ It should not include exploit code, credential theft, stealth bypasses, persiste
 
 ---
 
-# Possible Repository Names
-
-- first-hour-assessment
-- redteam-first-hour
-- attack-discovery-trainer
-- low-noise-assessment-guide
-- redteam-situational-awareness
-- assessment-compass
-
----
-
 # License
 
 MIT License or Apache-2.0 are good choices for an open-source educational project.
